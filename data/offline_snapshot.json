@@ -1,0 +1,347 @@
+[
+ {
+  "name": "situation-journaliere-des-barrages-dans-le-bassin-du-tensift",
+  "title": "Situation journalière des barrages dans le bassin du Tensift",
+  "notes": "Ce fichier présente la situation journalière des réserves en eau des principaux barrages dans le bassin du Tensift. Il fournit mensuellement, pour chaque barrage et pour chaque",
+  "organization": {
+   "title": "(non indiqué dans l'extrait)"
+  },
+  "tags": [],
+  "license_title": "Open Data Commons Open Database License (ODbL)",
+  "resources": [
+   {
+    "format": "XLSX",
+    "name": "Situation journalière des barrages dans le bassin du Tensift",
+    "url": "https://data.gov.ma/data/fr/dataset/situation-journaliere-des-barrages-dans-le-bassin-du-tensift"
+   }
+  ]
+ },
+ {
+  "name": "stat-hebdo-opcvm-2026",
+  "title": "Statistiques hebdomadaires des Organismes de Placement Collectif en Valeurs Mobilières",
+  "notes": "Ce fichier présente les statistiques hebdomadaires (actif net par catégorie OPCVM, indices de performance, souscriptions et rachats par catégorie OPCVM, etc.) des Organismes de",
+  "organization": {
+   "title": "(non indiqué dans l'extrait)"
+  },
+  "tags": [],
+  "license_title": "Open Data Commons Open Database License (ODbL)",
+  "resources": [
+   {
+    "format": "XLSX",
+    "name": "Statistiques hebdomadaires des Organismes de Placement Collectif en Valeurs Mobilières",
+    "url": "https://data.gov.ma/data/fr/dataset/stat-hebdo-opcvm-2026"
+   },
+   {
+    "format": "XLS",
+    "name": "Statistiques hebdomadaires des Organismes de Placement Collectif en Valeurs Mobilières",
+    "url": "https://data.gov.ma/data/fr/dataset/stat-hebdo-opcvm-2026"
+   }
+  ]
+ },
+ {
+  "name": "unites-mises-en-chantier-au-niveau-de-la-region-tanger-tetouan-alhoceima",
+  "title": "Unités mises en chantier au niveau de la région Tanger-Tetouan-alHoceima",
+  "notes": "Nombre annuel d'unités mises en chantier (lots, logements et unités de restructuration), au niveau de la région Tanger-Tetouan-alHoceima, ventilé par typologie et par catégorie d'opération",
+  "organization": {
+   "title": "(non indiqué dans l'extrait)"
+  },
+  "tags": [],
+  "license_title": "Open Data Commons Open Database License (ODbL)",
+  "resources": [
+   {
+    "format": "CSV",
+    "name": "Unités mises en chantier au niveau de la région Tanger-Tetouan-alHoceima",
+    "url": "https://data.gov.ma/data/fr/dataset/unites-mises-en-chantier-au-niveau-de-la-region-tanger-tetouan-alhoceima"
+   }
+  ]
+ },
+ {
+  "name": "unites-mises-en-chantier-au-niveau-de-la-region-souss-massa",
+  "title": "Unités mises en chantier au niveau de la région Souss-Massa",
+  "notes": "Nombre annuel d'unités mises en chantier (lots, logements et unités de restructuration), au niveau de la région Souss-Massa, ventilé par typologie et par catégorie d'opération",
+  "organization": {
+   "title": "(non indiqué dans l'extrait)"
+  },
+  "tags": [],
+  "license_title": "Open Data Commons Open Database License (ODbL)",
+  "resources": [
+   {
+    "format": "CSV",
+    "name": "Unités mises en chantier au niveau de la région Souss-Massa",
+    "url": "https://data.gov.ma/data/fr/dataset/unites-mises-en-chantier-au-niveau-de-la-region-souss-massa"
+   }
+  ]
+ },
+ {
+  "name": "unites-mises-en-chantier-au-niveau-de-la-region-rabat-sale-kenitra",
+  "title": "Unités mises en chantier au niveau de la région Rabat-Salé-Kenitra",
+  "notes": "Nombre annuel d'unités mises en chantier (lots, logements et unités de restructuration), au niveaude la région Rabat-Salé-Kenitra, ventilé par typologie et par catégorie d'opération",
+  "organization": {
+   "title": "(non indiqué dans l'extrait)"
+  },
+  "tags": [],
+  "license_title": "Open Data Commons Open Database License (ODbL)",
+  "resources": [
+   {
+    "format": "CSV",
+    "name": "Unités mises en chantier au niveau de la région Rabat-Salé-Kenitra",
+    "url": "https://data.gov.ma/data/fr/dataset/unites-mises-en-chantier-au-niveau-de-la-region-rabat-sale-kenitra"
+   }
+  ]
+ },
+ {
+  "name": "unites-mises-en-chantier-au-niveau-de-la-region-de-l-oriental",
+  "title": "Unités mises en chantier au niveau de la région de l'Oriental",
+  "notes": "Nombre annuel d'unités mises en chantier (lots, logements et unités de restructuration), au niveau de la région de l'Oriental, ventilé par typologie et par catégorie d'opération",
+  "organization": {
+   "title": "(non indiqué dans l'extrait)"
+  },
+  "tags": [],
+  "license_title": "Open Data Commons Open Database License (ODbL)",
+  "resources": [
+   {
+    "format": "CSV",
+    "name": "Unités mises en chantier au niveau de la région de l'Oriental",
+    "url": "https://data.gov.ma/data/fr/dataset/unites-mises-en-chantier-au-niveau-de-la-region-de-l-oriental"
+   }
+  ]
+ },
+ {
+  "name": "unites-mises-en-chantier-au-niveau-de-la-region-marrakech-safi",
+  "title": "Unités mises en chantier au niveau de la région Marrakech-Safi",
+  "notes": "Nombre annuel d'unités mises en chantier (lots, logements et unités de restructuration), au niveau de la région Marrakech-Safi, ventilé par typologie et par catégorie d'opération",
+  "organization": {
+   "title": "(non indiqué dans l'extrait)"
+  },
+  "tags": [],
+  "license_title": "Open Data Commons Open Database License (ODbL)",
+  "resources": [
+   {
+    "format": "CSV",
+    "name": "Unités mises en chantier au niveau de la région Marrakech-Safi",
+    "url": "https://data.gov.ma/data/fr/dataset/unites-mises-en-chantier-au-niveau-de-la-region-marrakech-safi"
+   }
+  ]
+ },
+ {
+  "name": "unites-mises-en-chantier-au-niveau-de-la-region-laayoune-sakia-hamra",
+  "title": "Unités mises en chantier au niveau de la région Laayoune Sakia Hamra",
+  "notes": "Nombre annuel d'unités mises en chantier (lots, logements et unités de restructuration), au niveau de la région Laayoune Sakia Hamra, ventilé par typologie et par catégorie d'opération",
+  "organization": {
+   "title": "(non indiqué dans l'extrait)"
+  },
+  "tags": [],
+  "license_title": "Open Data Commons Open Database License (ODbL)",
+  "resources": [
+   {
+    "format": "CSV",
+    "name": "Unités mises en chantier au niveau de la région Laayoune Sakia Hamra",
+    "url": "https://data.gov.ma/data/fr/dataset/unites-mises-en-chantier-au-niveau-de-la-region-laayoune-sakia-hamra"
+   }
+  ]
+ },
+ {
+  "name": "unites-mises-en-chantier-au-niveau-de-la-region-guelmim-oued-noun",
+  "title": "Unités mises en chantier au niveau de la région Guelmim-Oued Noun",
+  "notes": "Nombre annuel d'unités mises en chantier (lots, logements et unités de restructuration), au niveaude la région Guelmim-Oued Noun, ventilé par typologie et par catégorie d'opération",
+  "organization": {
+   "title": "(non indiqué dans l'extrait)"
+  },
+  "tags": [],
+  "license_title": "Open Data Commons Open Database License (ODbL)",
+  "resources": [
+   {
+    "format": "CSV",
+    "name": "Unités mises en chantier au niveau de la région Guelmim-Oued Noun",
+    "url": "https://data.gov.ma/data/fr/dataset/unites-mises-en-chantier-au-niveau-de-la-region-guelmim-oued-noun"
+   }
+  ]
+ },
+ {
+  "name": "unites-mises-en-chantier-au-niveau-de-la-region-fes-meknes",
+  "title": "Unités mises en chantier au niveau de la région Fes-Meknes",
+  "notes": "Nombre annuel d'unités mises en chantier (lots, logements et unités de restructuration), au niveau de la région Fes-Meknes, ventilé par typologie et par catégorie d'opération",
+  "organization": {
+   "title": "(non indiqué dans l'extrait)"
+  },
+  "tags": [],
+  "license_title": "Open Data Commons Open Database License (ODbL)",
+  "resources": [
+   {
+    "format": "CSV",
+    "name": "Unités mises en chantier au niveau de la région Fes-Meknes",
+    "url": "https://data.gov.ma/data/fr/dataset/unites-mises-en-chantier-au-niveau-de-la-region-fes-meknes"
+   }
+  ]
+ },
+ {
+  "name": "unites-mises-en-chantier-au-niveau-de-la-region-daraa-tafilalet",
+  "title": "Unités mises en chantier au niveau de la région Daraa-Tafilalet",
+  "notes": "Nombre annuel d'unités mises en chantier (lots, logements et unités de restructuration), au niveau de la région Daraa-Tafilalet, ventilé par typologie et par catégorie d'opération",
+  "organization": {
+   "title": "(non indiqué dans l'extrait)"
+  },
+  "tags": [],
+  "license_title": "Open Data Commons Open Database License (ODbL)",
+  "resources": [
+   {
+    "format": "CSV",
+    "name": "Unités mises en chantier au niveau de la région Daraa-Tafilalet",
+    "url": "https://data.gov.ma/data/fr/dataset/unites-mises-en-chantier-au-niveau-de-la-region-daraa-tafilalet"
+   }
+  ]
+ },
+ {
+  "name": "unites-mises-en-chantier-au-niveau-de-la-region-dakhla-oued-dahab",
+  "title": "Unités mises en chantier au niveau de la région Dakhla-Oued Dahab",
+  "notes": "Nombre annuel d'unités mises en chantier (lots, logements et unités de restructuration), au niveau de la région Dakhla-Oued Dahab, ventilé par typologie et par catégorie d'opération",
+  "organization": {
+   "title": "(non indiqué dans l'extrait)"
+  },
+  "tags": [],
+  "license_title": "Open Data Commons Open Database License (ODbL)",
+  "resources": [
+   {
+    "format": "CSV",
+    "name": "Unités mises en chantier au niveau de la région Dakhla-Oued Dahab",
+    "url": "https://data.gov.ma/data/fr/dataset/unites-mises-en-chantier-au-niveau-de-la-region-dakhla-oued-dahab"
+   }
+  ]
+ },
+ {
+  "name": "unites-mises-en-chantier-au-niveau-de-la-region-casablanca-settat",
+  "title": "Unités mises en chantier au niveau de la région Casablanca-Settat",
+  "notes": "Nombre annuel d'unités mises en chantier (lots, logements et unités de restructuration), au niveau de la région Casablanca-Settat, ventilé par typologie et par catégorie d'opération",
+  "organization": {
+   "title": "(non indiqué dans l'extrait)"
+  },
+  "tags": [],
+  "license_title": "Open Data Commons Open Database License (ODbL)",
+  "resources": [
+   {
+    "format": "CSV",
+    "name": "Unités mises en chantier au niveau de la région Casablanca-Settat",
+    "url": "https://data.gov.ma/data/fr/dataset/unites-mises-en-chantier-au-niveau-de-la-region-casablanca-settat"
+   }
+  ]
+ },
+ {
+  "name": "unites-mises-en-chantier-au-niveau-de-la-region-beni-mellal-kenifra",
+  "title": "Unités mises en chantier au niveau de la région Beni Mellal Kenifra",
+  "notes": "Nombre annuel d'unités mises en chantier (lots, logements et unités de restructuration), au niveau de la région Beni Mellal Kenifra, ventilé par typologie et par catégorie d'opération",
+  "organization": {
+   "title": "(non indiqué dans l'extrait)"
+  },
+  "tags": [],
+  "license_title": "Open Data Commons Open Database License (ODbL)",
+  "resources": [
+   {
+    "format": "CSV",
+    "name": "Unités mises en chantier au niveau de la région Beni Mellal Kenifra",
+    "url": "https://data.gov.ma/data/fr/dataset/unites-mises-en-chantier-au-niveau-de-la-region-beni-mellal-kenifra"
+   }
+  ]
+ },
+ {
+  "name": "unites-mises-en-chantier-au-niveau-national",
+  "title": "Unités mises en chantier au niveau national",
+  "notes": "Nombre annuel d'unités mises en chantier (lots, logements et unités de restructuration), au niveau national",
+  "organization": {
+   "title": "(non indiqué dans l'extrait)"
+  },
+  "tags": [],
+  "license_title": "Open Data Commons Open Database License (ODbL)",
+  "resources": [
+   {
+    "format": "CSV",
+    "name": "Unités mises en chantier au niveau national",
+    "url": "https://data.gov.ma/data/fr/dataset/unites-mises-en-chantier-au-niveau-national"
+   }
+  ]
+ },
+ {
+  "name": "unites-mises-en-chantier-au-niveau-national-par-region-ventile-par-typologie-et-par-categorie",
+  "title": "Unités mises en chantier au niveau national par région, ventilé par typologie et par catégorie d'opération",
+  "notes": "Nombre annuel d'unités mises en chantier (lots, logements et unités de restructuration), au niveau national par région, ventilé par typologie et par catégorie d'opération",
+  "organization": {
+   "title": "(non indiqué dans l'extrait)"
+  },
+  "tags": [],
+  "license_title": "Open Data Commons Open Database License (ODbL)",
+  "resources": [
+   {
+    "format": "CSV",
+    "name": "Unités mises en chantier au niveau national par région, ventilé par typologie et par catégorie d'opération",
+    "url": "https://data.gov.ma/data/fr/dataset/unites-mises-en-chantier-au-niveau-national-par-region-ventile-par-typologie-et-par-categorie"
+   }
+  ]
+ },
+ {
+  "name": "unites-mises-en-chantier_par_region",
+  "title": "Unités mises en chantier par région",
+  "notes": "Nombre annuel d'unités mises en chantier par région",
+  "organization": {
+   "title": "(non indiqué dans l'extrait)"
+  },
+  "tags": [],
+  "license_title": "Open Data Commons Open Database License (ODbL)",
+  "resources": [
+   {
+    "format": "CSV",
+    "name": "Unités mises en chantier par région",
+    "url": "https://data.gov.ma/data/fr/dataset/unites-mises-en-chantier_par_region"
+   }
+  ]
+ },
+ {
+  "name": "unites-mises-en-chantier",
+  "title": "Unités mises en chantier",
+  "notes": "Nombre annuel d'unités mises en chantier (lots, logements et unités de restructuration), au niveau national",
+  "organization": {
+   "title": "(non indiqué dans l'extrait)"
+  },
+  "tags": [],
+  "license_title": "Open Data Commons Open Database License (ODbL)",
+  "resources": [
+   {
+    "format": "CSV",
+    "name": "Unités mises en chantier",
+    "url": "https://data.gov.ma/data/fr/dataset/unites-mises-en-chantier"
+   }
+  ]
+ },
+ {
+  "name": "consommation-regionale-de-ciment",
+  "title": "Consommation régionale de ciment",
+  "notes": "Consommation annuelle de ciment par région ou groupe de régions",
+  "organization": {
+   "title": "(non indiqué dans l'extrait)"
+  },
+  "tags": [],
+  "license_title": "Open Data Commons Open Database License (ODbL)",
+  "resources": [
+   {
+    "format": "CSV",
+    "name": "Consommation régionale de ciment",
+    "url": "https://data.gov.ma/data/fr/dataset/consommation-regionale-de-ciment"
+   }
+  ]
+ },
+ {
+  "name": "consommation-nationale-de-ciment",
+  "title": "Consommation nationale de ciment",
+  "notes": "Consommation annuelle de ciment au niveau national",
+  "organization": {
+   "title": "(non indiqué dans l'extrait)"
+  },
+  "tags": [],
+  "license_title": "Open Data Commons Open Database License (ODbL)",
+  "resources": [
+   {
+    "format": "CSV",
+    "name": "Consommation nationale de ciment",
+    "url": "https://data.gov.ma/data/fr/dataset/consommation-nationale-de-ciment"
+   }
+  ]
+ }
+]
